@@ -1307,7 +1307,7 @@ window.ARTICLES = [
         "caption": "The Update Nobody Expected"
       }
     ],
-    "image": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1200&q=80",
+    "image": "images/reddit-14-kidney.jpg",
     "date": "Dec 6, 2026",
     "readTime": "7 min read"
   },
@@ -1655,7 +1655,7 @@ window.ARTICLES = [
         "caption": "Where She Is Now"
       }
     ],
-    "image": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1200&q=80",
+    "image": "images/reddit-18-wedding.jpg",
     "date": "Dec 5, 2026",
     "readTime": "7 min read"
   },
@@ -2053,7 +2053,7 @@ window.ARTICLES = [
         "caption": "10. The Proposal That Wasn't"
       }
     ],
-    "image": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=80",
+    "image": "images/reddit-22-viral-aita.jpg",
     "date": "Dec 4, 2026",
     "readTime": "9 min read"
   },
@@ -2401,7 +2401,7 @@ window.ARTICLES = [
         "caption": "The Update"
       }
     ],
-    "image": "https://images.unsplash.com/photo-1543807535-eceef0bc6599?auto=format&fit=crop&w=1200&q=80",
+    "image": "images/reddit-26-open-marriage.jpg",
     "date": "Dec 3, 2026",
     "readTime": "7 min read"
   },
@@ -2627,7 +2627,7 @@ window.ARTICLES = [
         "caption": "The Compromise"
       }
     ],
-    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=80",
+    "image": "images/reddit-29-mother-in-law.jpg",
     "date": "Dec 2, 2026",
     "readTime": "6 min read"
   },
