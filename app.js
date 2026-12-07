@@ -188,9 +188,9 @@ function openPage(name){
 function closeModal(){ $("#pageModal").hidden = true; document.body.style.overflow = ""; }
 
 document.addEventListener("DOMContentLoaded", function(){
+    var deepLink = /[?&]article=(\d+)/.exec(location.search || "");
   renderHome();
-  // Deep link: ?article=N opens that article on load
-  openArticleFromURL();
+  if(deepLink){ openArticle(+deepLink[1]); } // deep link: ?article=N opens that article
   document.querySelectorAll("[data-nav='home']").forEach(function(el){
     el.addEventListener("click", function(e){ e.preventDefault(); renderHome(); showView("homeView"); });
   });
