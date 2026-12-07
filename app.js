@@ -187,5 +187,12 @@ document.addEventListener("DOMContentLoaded", function(){
     var nav = $("#mainNav"); nav.classList.toggle("open");
     this.setAttribute("aria-expanded", nav.classList.contains("open"));
   });
+  // Close the mobile menu whenever a nav link is tapped, so the menu does not stay open over the content
+  document.querySelectorAll(".main-nav a").forEach(function(el){
+    el.addEventListener("click", function(){
+      $("#mainNav").classList.remove("open");
+      $("#menuToggle").setAttribute("aria-expanded", "false");
+    });
+  });
 });
 })();
