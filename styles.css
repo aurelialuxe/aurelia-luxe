@@ -115,6 +115,7 @@ button{font-family:var(--font-body);cursor:pointer}
 .footer-bottom{text-align:center;padding:18px;border-top:1px solid rgba(255,255,255,.12);font-size:13px;color:#94A3B8}
 
 /* Modal */
+.modal[hidden]{display:none}
 .modal{position:fixed;inset:0;background:rgba(15,23,42,.6);display:flex;align-items:flex-start;justify-content:center;z-index:100;padding:40px 16px;overflow:auto}
 .modal-card{background:var(--surface);border-radius:var(--radius);max-width:760px;width:100%;padding:36px;position:relative;box-shadow:0 30px 60px rgba(0,0,0,.3)}
 .modal-close{position:absolute;top:14px;right:14px;border:1px solid var(--border);background:var(--surface);border-radius:50%;width:36px;height:36px;font-size:15px}
