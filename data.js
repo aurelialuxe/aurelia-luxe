@@ -4132,5 +4132,87 @@ window.ARTICLES = [
     "image": "https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?auto=format&fit=crop&w=1200&q=80",
     "date": "Dec 4, 2026",
     "readTime": "12 min read"
-  }
+  }  ,
+{
+  "id": 46,
+  "category": "Reddit Story",
+  "title": "I'm Pregnant, Married, and Having an Affair With My Neighbor",
+  "excerpt": "She is 28 weeks pregnant, married for four years, and in love with the kind neighbor next door — the viral Reddit confession about an abusive marriage, a forbidden affair, and a plan to finally leave.",
+  "intro": "This is the confession that stopped Reddit mid-scroll. A 28-year-old stay-at-home mom, 28 weeks pregnant with her second baby, married for four years and together with her husband for eight, wrote that she is having an affair with her neighbor — and that she does not feel guilty toward her husband at all. Not because cheating is right. She says it plainly: she does not believe in cheating, and she is ashamed of doing something she knows is wrong. But after years of insults, control, and being hurt by the man she married, she says the neighbor is the first person who showed her what kindness actually looks like. Here is her story, paraphrased with names changed, exactly as it unfolded.",
+  "sections": [
+    {
+      "h": "The Marriage I Thought I Had",
+      "text": "In the beginning, he swept her off her feet. That is how she tells it, and how so many women in the comments said their own stories began. He spoiled her. He made her feel like love was supposed to feel — flowers, attention, big promises, the feeling of being chosen. She married him after four years together, believing she had found the person she would build a life with. She did not see the warning signs then, and she is honest about that now. The little insults, the controlling streak, the way his temper could turn a normal question into a fight — all of it arrived so slowly that she barely noticed it happening. It was never one dramatic moment. It was a hundred small ones, spread across years, each one easy to explain away on its own. By the time she understood what her marriage had become, she was already a mother, already a stay-at-home mom, and already far from the life she had imagined.",
+      "bullets": [
+        "He spoiled her in the beginning, and she believed she had found real love.",
+        "The insults and control arrived so slowly that she barely noticed them until years later."
+      ],
+      "image": "https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=1200&q=80",
+      "caption": "The Marriage I Thought I Had"
+    },
+    {
+      "h": "How It Changed, Slowly",
+      "text": "Now, she says, her husband does not like her, let alone love her. He wants her around for what she can do for him: sex when he wants it, carrying and birthing his children, cooking his meals, keeping his house in order, handling every household need, and looking nice beside him when he needs someone for that. He has never said any of this outright, she writes — he does not have to. It is obvious in how he treats her. He critiques her appearance and the way she does chores. If she asks him an innocent question, he answers in the harshest, cruelest tone, as if she asked the stupidest question he has ever heard, or as if she were accusing him of something terrible. Just that day, he told her not to speak, and to act as if she did not exist. He helps with nothing at home, and she has learned not to even ask anymore, because asking only brings eye rolls, attitude, and a fresh insult about something she did not do to his standards.",
+      "bullets": [
+        "He critiques her appearance and her chores, and answers innocent questions with cruelty.",
+        "He told her not to speak, and to act as if she did not exist."
+      ],
+      "image": "https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?auto=format&fit=crop&w=1200&q=80",
+      "caption": "How It Changed, Slowly"
+    },
+    {
+      "h": "Trapped at Home",
+      "text": "After their first baby was born, he persuaded her to become a stay-at-home mom. She liked the idea at first — she wanted to be home with her daughter. But things got worse after that, and she realized she was trapped. She had gone into it with little money or savings of her own, and she has never had a job since moving there. She lives states away from her family, her connections in the area are slim, and her husband, she says, seems to know everyone — people in every line of work, influential people around where they live. He has told her he will make her life a living hell if she tries to leave him, and that he will do whatever it takes to get custody of their children. She is scared of what he will do. And he has hurt her physically, on many occasions. The most recent was the week before Christmas, when he got mad at something she said and dragged her harshly by the wrist from the living room into the kitchen, gripping her so tight he left finger-shaped bruises on her wrist.",
+      "bullets": [
+        "She became a stay-at-home mom and realized too late that she had no money or savings of her own.",
+        "He has threatened to make her life hell and fight for custody if she tries to leave."
+      ],
+      "image": "https://images.unsplash.com/photo-1449157291145-7efd050a4d0e?auto=format&fit=crop&w=1200&q=80",
+      "caption": "Trapped at Home"
+    },
+    {
+      "h": "The Neighbor Next Door",
+      "text": "The neighbor is in his early thirties, an attorney — not the divorce kind — who works remotely from home some of the time. Their backyards sit right next to each other, and it started with casual talk across the fence. She spends a lot of time outside with her three-year-old daughter, because she has thrown herself into landscaping their bare backyard, and learning to garden has given her some kind of solace. Eventually they started crossing into each other's yards. He was more natural with her daughter than the girl's own father is — her father yells when she cries and says it is her mother's job to handle it. Just the other day, she writes, her daughter was playing on the living room floor while her husband sat there, and when she asked him where the girl had gone, he said he did not know, that was her job. The neighbor, by contrast, picked up on what was happening in their home right away. He had heard the yelling. He had heard the way her husband spoke to her outside, and before he even knew her, he stepped in to defend her.",
+      "bullets": [
+        "It started with casual talk across the fence between their backyards.",
+        "He stepped in to defend her against her husband before he even knew her."
+      ],
+      "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80",
+      "caption": "The Neighbor Next Door"
+    },
+    {
+      "h": "The Day We Crossed the Line",
+      "text": "For months, they were only friends — and he became her only confidant, the only person who knew what was really going on behind closed doors. He had girlfriends in that time, two of whom she met, and she admits she felt jealous, even though she told herself she was only jealous of the idea that they had the chance to be with a wonderful man, while she had made the mistake of getting stuck with the man she married. Sometimes they went places together during the day while her husband was at work — never in the car, because that felt like crossing a line, only walking to the park or a coffee shop nearby, always with her daughter along, which somehow made it feel innocent. And it was innocent, even after she developed feelings for him. Then one Saturday afternoon, they kissed in his kitchen. They both immediately said it was a bad idea and that it should not go further. He worried about what would happen to her if her husband found out. But the feelings were already there, and so was the comparison she could no longer unsee: one man who made her feel small, and one who made her feel safe.",
+      "bullets": [
+        "They walked to the park and coffee shops together, always with her daughter along.",
+        "One Saturday afternoon they kissed in his kitchen — and both immediately said it was a bad idea."
+      ],
+      "image": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+      "caption": "The Day We Crossed the Line"
+    },
+    {
+      "h": "The Baby, the Guilt, and the Truth",
+      "text": "Her husband then decided it was a good time to have another baby, even though he barely helps with the one they already have. She did not want another baby — she knew she would be doing all the work again, and that they should not be bringing another child into this mess. But she obeyed. She stopped taking her birth control, hating herself for it, because he has a way of getting her to do what he wants, and she feels like a shell of herself, like she does not even know who she is or how to speak with her own voice anymore. She got pregnant within about two months, and every time she took a test she prayed it would be negative. She was devastated when it was positive. The baby is not her neighbor's — they did not have sex for the first time until after she was pregnant, when she was around three months along, and he had begged her not to give in to her husband. After she got pregnant, he became more caring, more protective, more of a safe place. She says she has never felt anything like being with him, not even when her marriage was supposedly good. He has told her he wishes it was his baby she was carrying, and she wishes that too.",
+      "bullets": [
+        "She did not want another baby, but she gave in to her husband's pressure.",
+        "The baby is her husband's — she and her neighbor were not physical until after she was pregnant."
+      ],
+      "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1200&q=80",
+      "caption": "The Baby, the Guilt, and the Truth"
+    },
+    {
+      "h": "What Reddit Said — and My Resolution for 2026",
+      "text": "The comments did not judge her the way she feared they would. Readers told her the same thing, over and over: the affair is not the real story here — the abuse is. They told her that a husband who drags his pregnant wife by the wrist, who tells her not to speak, who threatens her over custody, is not a husband she owes loyalty to, and that her guilt should sit with what was done to her, not with the one kind thing she found for herself. They urged her to talk to a domestic violence hotline, to document everything, to quietly gather her documents and money, and to speak to a divorce attorney — the neighbor even offered to connect her with help. She has told herself that 2026 will be the year she gets divorced, and she hopes she will follow through this time. She has come close several times over the past two years, she writes, but always got too scared and was pulled back in. Her New Year's resolution is to get a divorce. Millions of readers are rooting for her to keep it — and for her, and her children, to finally be safe.",
+      "bullets": [
+        "Readers told her the abuse, not the affair, is the real story here.",
+        "Her New Year's resolution is to get a divorce in 2026 — and to finally be safe."
+      ],
+      "image": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1200&q=80",
+      "caption": "What Reddit Said — and My Resolution for 2026"
+    }
+  ],
+  "image": "images/reddit-46-pregnant-neighbor.jpg",
+  "date": "Dec 7, 2026",
+  "readTime": "9 min read"
+}
 ];
