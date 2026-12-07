@@ -80,7 +80,27 @@ function bindCards(container){
 }
 function renderGrid(el, list){ el.innerHTML = list.map(cardHTML).join(""); bindCards(el); }
 
+/* Shareable per-article URLs: ?article=N opens that article, and opening
+   an article updates the URL (replaceState, no reload). Category and home
+   views keep the plain homepage URL. */
+function syncArticleURL(id){
+  try{
+    var u = id ? (location.pathname + "?article=" + id) : location.pathname;
+    history.replaceState(null, "", u);
+  }catch(e){ /* file:// or restricted contexts: URL sync is best-effort */ }
+}
+function openArticleFromURL(){
+  try{
+    var m = /[?&]article=(\d+)/.exec(location.search || "");
+    if(m){
+      var id = +m[1];
+      if(ARTICLES.some(function(x){ return x.id === id; })){ openArticle(id); return true; }
+    }
+  }catch(e){}
+  return false;
+}
 function renderHome(){
+  syncArticleURL(null);
   applyTheme(null);
   setBanner("The Royal Editorial","Luxury, Stories & Trends — Curated for You","Fashion, beauty, home, games and the stories America is talking about — all in one elegant place.");
   var featured = ARTICLES.slice(0,3);
@@ -108,6 +128,7 @@ function renderHome(){
 }
 
 function openCategory(cat){
+  syncArticleURL(null);
   applyTheme(cat);
   setBanner(cat, CATEGORIES[cat].banner, CATEGORIES[cat].desc);
   $("#catEyebrow").textContent = cat + " · " + CATEGORIES[cat].banner;
@@ -139,6 +160,7 @@ function openArticle(id){
   if(related.length < 3){ related = related.concat(ARTICLES.filter(function(x){ return x.category!==a.category; }).slice(0, 3-related.length)); }
   renderGrid($("#relatedGrid"), related);
   showView("articleView");
+  syncArticleURL(id);
 }
 
 function doSearch(q){
@@ -167,6 +189,8 @@ function closeModal(){ $("#pageModal").hidden = true; document.body.style.overfl
 
 document.addEventListener("DOMContentLoaded", function(){
   renderHome();
+  // Deep link: ?article=N opens that article on load
+  openArticleFromURL();
   document.querySelectorAll("[data-nav='home']").forEach(function(el){
     el.addEventListener("click", function(e){ e.preventDefault(); renderHome(); showView("homeView"); });
   });

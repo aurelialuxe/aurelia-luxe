@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aurelialuxe.github.io/aurelia-luxe/sitemap.xml
