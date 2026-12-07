@@ -4214,5 +4214,77 @@ window.ARTICLES = [
   "image": "images/reddit-46-pregnant-neighbor.jpg",
   "date": "Dec 7, 2026",
   "readTime": "9 min read"
-}
+},
+  {
+    "id": 47,
+    "category": "Reddit Story",
+    "title": "TIFU by Getting in the Shower With My Future Mother-in-Law",
+    "excerpt": "He woke up, heard the shower running, and decided to surprise his fiancee. It was not his fiancee. This is the viral TIFU story Reddit could not stop laughing at — and the update makes it even better.",
+    "intro": "This actually happened about thirty minutes ago and I still can't process it. That is how the post begins, and it is one of the most-shared TIFU stories on Reddit for a reason. A man woke up one morning, heard the shower running in his bathroom, and decided to join his fiancee for a little surprise. He got fully naked, tiptoed into the shower, and wrapped his arms around her from behind — only to realize, seconds too late, that the woman in the shower was not his fiancee at all. It was her mother. Here is his story, exactly as it happened, including the update he posted hours later.",
+    "sections": [
+      {
+        "h": "The Morning It All Happened",
+        "text": "He and his fiancee live together in their house, and because of the whole quarantine situation, she had been worried about her mother being all alone. So they invited her mother to stay with them, and she agreed. It was a bit awkward at first, he writes, but she is good company, and they passed the awkward stage within two days. Everything was fine — until one morning. He woke up and his fiancee was not in bed, but he could hear the shower running in their bathroom. That was all it took. Feeling a bit frisky, he decided to join her in the shower and maybe play around a bit. He got fully naked and ready to go. In his head, this was going to be one of those hot, romantic movie moments. In real life, it was about to become the most embarrassing morning of his life.",
+        "bullets": [
+          "His future mother-in-law was staying with them during quarantine so she would not be alone.",
+          "He woke up, his fiancee was not in bed, and the shower in their bathroom was already running."
+        ],
+        "image": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80",
+        "caption": "The Morning It All Happened"
+      },
+      {
+        "h": "The Worst Idea in the World",
+        "text": "He opened the bathroom door and the speakers in the bathroom were playing music. And then it hit him. Maybe he should tiptoe in and seductively start kissing from behind, like in the movies. It looks hot there, he thought, so maybe it will be the same in real life, right? So he stealthily made his way into the shower and wrapped his arms around who he thought was his fiancee. When she screamed, he just started laughing — his second wrong move — and said in a deep voice, \"it's just me baby,\" and tried again. It was only when she shouted his name and told him to get the fuck out that he realized it was actually her mother. That was the moment the movie scene ended and real life crashed in.",
+        "bullets": [
+          "He tiptoed in and started kissing her from behind, like in the movies.",
+          "When she screamed, he laughed and said \"it's just me baby\" — before she shouted his name and told him to get out."
+        ],
+        "image": "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=1200&q=80",
+        "caption": "The Worst Idea in the World"
+      },
+      {
+        "h": "Five Seconds That Felt Like Forever",
+        "text": "Since he describes himself as a slow idiot, he just stood there for about five seconds, staring at her as she covered herself, before apologizing and running out. Five seconds. In a moment like that, five seconds feels like an hour. He ran out of the bathroom, and by the time he was typing the post, he was sitting in his car in the garage, still trying to process what had just happened. He still did not know where his fiancee was, or why the hell her mother was showering in their private bathroom instead of the house bathroom. So that was his life right then, he wrote, and he did not know how he would live through it. His TL;DR said it all: he woke up and thought he should join his fiancee in the shower, but it turned out to be her mother. His life was over.",
+        "bullets": [
+          "He froze for about five seconds, staring, before apologizing and running out.",
+          "He ended up sitting in his car in the garage, typing the post, with no idea where his fiancee was."
+        ],
+        "image": "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Five Seconds That Felt Like Forever"
+      },
+      {
+        "h": "Why He Didn't Realize Sooner",
+        "text": "In an edit to the post, he explained the one detail that made the whole thing almost understandable. He did not realize it was not his fiancee sooner because the two of them literally look like sisters. Her mother does not age at all, he wrote, and they share the same hair color and the same body type, for lack of a better word. From behind, in a steamy shower, with music playing and his eyes on a romantic surprise instead of on the details, he genuinely could not tell the difference. It does not make the story any less mortifying — if anything, Reddit found it even funnier and even more relatable once he added that detail — but it does explain how a mistake like this can actually happen to a real person on a normal morning.",
+        "bullets": [
+          "His fiancee and her mother look like sisters — same hair color, same body type.",
+          "Her mother does not age at all, he wrote, which is why he did not realize sooner."
+        ],
+        "image": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1200&q=80",
+        "caption": "Why He Didn't Realize Sooner"
+      },
+      {
+        "h": "The Update: Facing Them on the Couch",
+        "text": "After spending the past hours across the street with his friend, building up confidence, he finally went back home and found both of them sitting on the couch. He first went up to kiss his fiancee and greet her, but she sort of turned her cheek as he came in — he was, in his own words, bloody sweating bricks at this point — and said something along the lines of, \"So my mother says you two had quite the morning.\" He cannot even explain how scared he was, since they both looked serious, so he just started explaining his side of the story. When all was said, they both kind of looked at each other and then broke into laughter. Apparently her en suite's shower had terrible pressure that morning, so his fiancee had said her mother could try theirs. That was the whole mystery solved.",
+        "bullets": [
+          "He hid across the street with his friend for hours before building up the confidence to go home.",
+          "His fiancee's en suite shower had terrible pressure that morning, so she had told her mother to use theirs."
+        ],
+        "image": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
+        "caption": "The Update: Facing Them on the Couch"
+      },
+      {
+        "h": "What Reddit Said — and the Lesson He Will Never Forget",
+        "text": "So basically, they are back in the awkward phase, and her mother can barely look him in the eye. And though his fiancee says she is fine with it and understands, he can tell she is a bit angry and disturbed by the fact that her mother and he saw each other naked — and also that he did not realize it was not her sooner. Reddit, of course, had a field day. Thousands of comments called it one of the greatest TIFU posts ever, while others admitted they had almost done the same thing, or shared their own shower mix-ups. The verdict was unanimous on one thing: nobody was the villain here, just a man, a bad shower, and a morning that went spectacularly wrong. Needless to say, he wrote, he will never surprise his fiancee in the shower ever again.",
+        "bullets": [
+          "They are back in the awkward phase, and her mother can barely look him in the eye.",
+          "He will never surprise his fiancee in the shower ever again."
+        ],
+        "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80",
+        "caption": "What Reddit Said — and the Lesson He Will Never Forget"
+      }
+    ],
+    "image": "images/reddit-47-shower-mil.jpg",
+    "date": "Dec 7, 2026",
+    "readTime": "7 min read"
+  }
 ];
