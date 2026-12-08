@@ -126,6 +126,23 @@ button{font-family:var(--font-body);cursor:pointer}
 .contact-form input,.contact-form textarea{padding:12px 14px;border:1px solid var(--border);border-radius:12px;font-family:var(--font-body);font-size:15px;width:100%}
 .form-note{font-size:13px;color:var(--muted)}
 
+/* Adsterra ads — royal ivory styling, labelled, responsive, no layout breakage */
+.ad-slot{margin:18px auto 0}
+.ad-label{display:block;text-align:center;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.ad-banner{max-width:728px;padding:0 16px}
+.ad-banner-inner{background:var(--surface);border:1px solid var(--border);border-radius:12px;min-height:90px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.ad-banner-inner iframe{max-width:100%}
+.ad-sidebar{width:300px;max-width:calc(100% - 32px)}
+.ad-sidebar #container-677152e01ab7ae66e30cf0be4477ee2b{background:var(--surface);border:1px solid var(--border);border-radius:12px;min-height:250px;overflow:hidden}
+@media (min-width:1900px){
+  /* True right-rail sidebar on ultra-wide screens (content is 1240px, so 300px fits beside it) */
+  .ad-sidebar{position:fixed;right:24px;top:50%;transform:translateY(-50%);margin:0;z-index:40}
+}
+@media (max-width:720px){
+  .ad-banner{margin-top:12px}
+  .ad-banner-inner{min-height:90px}
+}
+
 /* Responsive */
 @media (max-width:900px){
   .hero-feature{grid-template-columns:1fr}
