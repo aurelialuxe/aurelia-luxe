@@ -138,6 +138,11 @@ button{font-family:var(--font-body);cursor:pointer}
   /* True right-rail sidebar on ultra-wide screens (content is 1240px, so 300px fits beside it) */
   .ad-sidebar{position:fixed;right:24px;top:50%;transform:translateY(-50%);margin:0;z-index:40}
 }
+/* Sidebar ad moved INTO the middle of an article: centered in-article
+   block inside the article column. Must beat the fixed-rail rule above,
+   so it is declared after it. */
+.ad-sidebar.ad-in-article{position:static;transform:none;width:300px;max-width:calc(100% - 32px);margin:36px auto;z-index:auto}
+.ad-sidebar.ad-in-article .ad-label{margin-bottom:8px}
 @media (max-width:720px){
   .ad-banner{margin-top:12px}
   .ad-banner-inner{min-height:90px}

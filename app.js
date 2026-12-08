@@ -99,7 +99,44 @@ function openArticleFromURL(){
   }catch(e){}
   return false;
 }
+
+/* Adsterra sidebar ad (300x250) — ONE element, ONE container id, moved
+   between two homes, never cloned or re-injected:
+   - Home / category / search views: docked under the theme banner (its
+     original position in index.html).
+   - Article view: moved into the middle of #artBody, before the middle
+     section heading, so the reader meets it while scrolling.
+   The invoke.js script stays where it is in index.html and runs only once;
+   moving the aside node does not re-run it. */
+var sidebarAdHome = null; /* {parent, next} captured on first DOMContentLoaded */
+function captureSidebarAdHome(){
+  var aside = document.querySelector(".ad-sidebar");
+  if(aside && !sidebarAdHome){
+    sidebarAdHome = {parent: aside.parentNode, next: aside.nextSibling};
+  }
+}
+function dockSidebarAd(){
+  var aside = document.querySelector(".ad-sidebar");
+  if(!aside || !sidebarAdHome) return;
+  aside.classList.remove("ad-in-article");
+  sidebarAdHome.parent.insertBefore(aside, sidebarAdHome.next);
+}
+function moveSidebarAdIntoArticle(){
+  var aside = document.querySelector(".ad-sidebar");
+  var body = $("#artBody");
+  if(!aside || !body) return;
+  aside.classList.add("ad-in-article");
+  var heads = body.querySelectorAll("h2");
+  if(heads.length){
+    /* Insert before the middle section heading: reader has scrolled
+       through roughly half the article when the ad appears. */
+    body.insertBefore(aside, heads[Math.floor(heads.length / 2)]);
+  }else{
+    body.appendChild(aside);
+  }
+}
 function renderHome(){
+  dockSidebarAd();
   syncArticleURL(null);
   applyTheme(null);
   setBanner("The Royal Editorial","Luxury, Stories & Trends — Curated for You","Fashion, beauty, home, games and the stories America is talking about — all in one elegant place.");
@@ -128,6 +165,7 @@ function renderHome(){
 }
 
 function openCategory(cat){
+  dockSidebarAd();
   syncArticleURL(null);
   applyTheme(cat);
   setBanner(cat, CATEGORIES[cat].banner, CATEGORIES[cat].desc);
@@ -155,7 +193,12 @@ function openArticle(id){
     html += '<p>'+esc(s.text)+'</p>';
     if(s.bullets && s.bullets.length){ html += '<ul>' + s.bullets.map(function(b){ return '<li>'+esc(b)+'</li>'; }).join("") + '</ul>'; }
   });
+  /* Dock the ad out of the article first: setting innerHTML below would
+     destroy it if it is still inside #artBody from a previous article. */
+  dockSidebarAd();
   $("#artBody").innerHTML = html;
+  /* Then move the same single ad node into the middle of this article. */
+  moveSidebarAdIntoArticle();
   var related = ARTICLES.filter(function(x){ return x.category===a.category && x.id!==a.id; }).slice(0,3);
   if(related.length < 3){ related = related.concat(ARTICLES.filter(function(x){ return x.category!==a.category; }).slice(0, 3-related.length)); }
   renderGrid($("#relatedGrid"), related);
@@ -164,6 +207,7 @@ function openArticle(id){
 }
 
 function doSearch(q){
+  dockSidebarAd();
   q = q.trim().toLowerCase();
   if(!q){ renderHome(); showView("homeView"); return; }
   var hits = ARTICLES.filter(function(a){
@@ -189,6 +233,7 @@ function closeModal(){ $("#pageModal").hidden = true; document.body.style.overfl
 
 document.addEventListener("DOMContentLoaded", function(){
     var deepLink = /[?&]article=(\d+)/.exec(location.search || "");
+  captureSidebarAdHome();
   renderHome();
   if(deepLink){ openArticle(+deepLink[1]); } // deep link: ?article=N opens that article
   document.querySelectorAll("[data-nav='home']").forEach(function(el){
